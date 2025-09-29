@@ -1,0 +1,69 @@
+body {
+  background: #faf8ef;
+  color: #222;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+#game {
+  display: inline-block;
+  margin: 20px auto;
+  background: #bbada0;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  margin: 4px;
+  background: #eee4da;
+  border-radius: 3px;
+  font-size: 2em;
+  font-weight: bold;
+  line-height: 60px;
+  text-align: center;
+}
+
+.cell[data-value="2"] { background: #eee4da; color: #776e65; }
+.cell[data-value="4"] { background: #ede0c8; color: #776e65; }
+.cell[data-value="8"] { background: #f2b179; color: #fff; }
+.cell[data-value="16"] { background: #f59563; color: #fff; }
+.cell[data-value="32"] { background: #f67c5f; color: #fff; }
+.cell[data-value="64"] { background: #f65e3b; color: #fff; }
+.cell[data-value="128"] { background: #edcf72; color: #fff; }
+.cell[data-value="256"] { background: #edcc61; color: #fff; }
+.cell[data-value="512"] { background: #edc850; color: #fff; }
+.cell[data-value="1024"] { background: #edc53f; color: #fff; }
+.cell[data-value="2048"] { background: #edc22e; color: #fff; }
+
+button {
+  margin-top: 15px;
+  background: #bbada0;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff9800;
+  color: #222;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.8em;
+  color: #666;
+}
